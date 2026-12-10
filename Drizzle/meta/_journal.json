@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796650188674,
+      "tag": "0000_cooing_franklin_richards",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796715731621,
+      "tag": "0001_curly_master_mold",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796718052000,
+      "tag": "0002_add_trading_sessions",
+      "breakpoints": true
+    }
+  ]
+}
